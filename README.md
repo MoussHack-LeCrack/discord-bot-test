@@ -1,2 +1,2 @@
 # discord-bot-test
-test
+WIP, test pour mon serv. flemme de finir.

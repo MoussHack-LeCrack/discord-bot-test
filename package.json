@@ -1,0 +1,14 @@
+{
+  "name": "discord-bot-test",
+  "version": "0.0.1",
+  "description": "bot discord casse vite fait pour tester deux trucs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3"
+  },
+  "license": "UNLICENSED"
+}
+
